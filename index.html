@@ -1,0 +1,831 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  
+  <!-- SEO Meta Tags -->
+  <title>Farmers Market | Fresh Organic Harvest Delivered to Your Door</title>
+  <meta name="description" content="Chalkboard signs, crate wood, and tomato red. Get farm-fresh vegetables, organic fruits, artisan bread, and pantry essentials delivered straight to your door.">
+  <meta name="keywords" content="organic food delivery, local farmers market, farm fresh eggs, heritage tomatoes, local bakery scone, artisan sourdough">
+  <meta name="author" content="Farmers Market">
+  
+  <!-- Stylesheets -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Header -->
+  <header class="header" id="header">
+    <div class="container header-container">
+      <a href="#" class="logo" id="logo-link">
+        Farmers Market<span>.</span>
+      </a>
+      
+      <nav aria-label="Main Navigation">
+        <ul class="nav-menu" id="nav-menu">
+          <li><a href="#hero" class="nav-link">Home</a></li>
+          <li><a href="#shop" class="nav-link">Shop Market</a></li>
+          <li><a href="#farmers" class="nav-link">Our Farmers</a></li>
+          <li><a href="#newsletter" class="nav-link">Contact</a></li>
+        </ul>
+      </nav>
+      
+      <div class="header-actions">
+        <!-- Search Box -->
+        <div class="search-box">
+          <input type="text" class="search-input" id="search-input" placeholder="Search harvest..." aria-label="Search produce">
+          <button class="search-btn" id="search-btn" aria-label="Submit search query">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <circle cx="11" cy="11" r="8"></circle>
+              <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+            </svg>
+          </button>
+        </div>
+
+        <button class="cart-trigger" id="cart-trigger" aria-label="Open Shopping Basket">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="9" cy="21" r="1"></circle>
+            <circle cx="20" cy="21" r="1"></circle>
+            <path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"></path>
+          </svg>
+          Basket
+          <span class="cart-count" id="cart-count">0</span>
+        </button>
+        
+        <button class="mobile-menu-btn" id="mobile-menu-btn" aria-label="Toggle Menu">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <line x1="3" y1="12" x2="21" y2="12"></line>
+            <line x1="3" y1="6" x2="21" y2="6"></line>
+            <line x1="3" y1="18" x2="21" y2="18"></line>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    
+    <!-- Hero Section -->
+    <section class="hero" id="hero">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <span class="hero-badge">Picked at dawn, delivered by dusk</span>
+          <h1 class="hero-title">
+            <span>From Soil to Spoon...</span>
+            Fresh Organic Harvest Delivered to Your Door.
+          </h1>
+          <p class="hero-description">
+            Sourced directly from local orchards and organic farms. No middleman, no artificial preservation. Just genuine, nutrient-rich food grown by people who love the land.
+          </p>
+          <div class="hero-ctas">
+            <!-- Sole interaction driver on the hero view: Tertiary color -->
+            <a href="#shop" class="btn btn-primary" id="hero-primary-cta">Explore the Market</a>
+            <a href="#farmers" class="btn btn-secondary" id="hero-secondary-cta">Meet the Farmers</a>
+          </div>
+        </div>
+        
+        <div class="hero-image-wrapper">
+          <div class="hero-image-frame">
+            <img src="https://images.unsplash.com/photo-1542838132-92c53300491e?auto=format&fit=crop&w=800&q=80" alt="Fresh organic vegetables in a wooden farm crate">
+          </div>
+          <div class="hero-stamp" aria-hidden="true">
+            <span class="stamp-text">100%<br>Organic</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="features" id="features">
+      <div class="container features-grid">
+        
+        <div class="feature-card">
+          <div class="feature-icon" aria-hidden="true">🚜</div>
+          <h3 class="feature-title">Same-Day Harvest</h3>
+          <p class="feature-desc">Our greens are cut at sunrise and arriving at your kitchen table by evening for peak nutritional value.</p>
+        </div>
+
+        <div class="feature-card">
+          <div class="feature-icon" aria-hidden="true">🍎</div>
+          <h3 class="feature-title">Certified Organic</h3>
+          <p class="feature-desc">Every product is grown naturally, without synthetic pesticides, weed-killers, or chemical additives.</p>
+        </div>
+
+        <div class="feature-card">
+          <div class="feature-icon" aria-hidden="true">🤝</div>
+          <h3 class="feature-title">Supporting Family Farms</h3>
+          <p class="feature-desc">We channel 80% of every sale directly back into our network of hardworking local family farmers.</p>
+        </div>
+        
+      </div>
+    </section>
+
+    <!-- Shop Catalog Section -->
+    <section class="shop" id="shop">
+      <div class="container">
+        
+        <div class="section-header">
+          <span class="section-label">Freshly Stocked Today</span>
+          <h2 class="section-title">Browse the Market Stand</h2>
+        </div>
+        
+        <!-- Category Filtering -->
+        <div class="catalog-tabs" id="catalog-tabs">
+          <button class="tab-btn active" data-category="all" id="tab-all">All Goods</button>
+          <button class="tab-btn" data-category="vegetables" id="tab-veg">Vegetables</button>
+          <button class="tab-btn" data-category="fruits" id="tab-fruits">Fruits</button>
+          <button class="tab-btn" data-category="bakery" id="tab-bakery">Bakery</button>
+          <button class="tab-btn" data-category="pantry" id="tab-pantry">Pantry & Farm Egg</button>
+        </div>
+        
+        <!-- Products Grid -->
+        <div class="products-grid" id="products-grid">
+          
+          <!-- Product 1 -->
+          <div class="product-card" data-id="p1" data-category="vegetables">
+            <span class="product-badge">Best Seller</span>
+            <div class="product-image-wrapper">
+              <img class="product-image" src="https://images.unsplash.com/photo-1595855759920-86582396756a?auto=format&fit=crop&w=600&q=80" alt="Heirloom tomatoes on vine">
+            </div>
+            <div class="product-info">
+              <span class="product-category">Vegetables</span>
+              <h3 class="product-title">Heritage Heirloom Tomatoes</h3>
+              <p class="product-desc">Sweet, juicy, and vine-ripened in compost-rich soil. Perfect for rustic caprese salads or fresh pasta sauce.</p>
+              <div class="product-meta">
+                <div class="product-price-box">
+                  <span class="product-weight">approx. 1 lb bag</span>
+                  <span class="product-price">$4.99</span>
+                </div>
+                <button class="product-add-btn" data-id="p1" data-name="Heritage Heirloom Tomatoes" data-price="4.99" data-img="https://images.unsplash.com/photo-1595855759920-86582396756a?auto=format&fit=crop&w=600&q=80" id="btn-add-p1">
+                  Add to Basket
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Product 2 -->
+          <div class="product-card" data-id="p2" data-category="vegetables">
+            <div class="product-image-wrapper">
+              <img class="product-image" src="https://images.unsplash.com/photo-1628773822503-930a84000a82?auto=format&fit=crop&w=600&q=80" alt="Fresh green curly kale">
+            </div>
+            <div class="product-info">
+              <span class="product-category">Vegetables</span>
+              <h3 class="product-title">Crisp Organic Curly Kale</h3>
+              <p class="product-desc">Freshly harvested at dawn. Extremely crisp, robust green leaves packed with dense, essential micronutrients.</p>
+              <div class="product-meta">
+                <div class="product-price-box">
+                  <span class="product-weight">1 large bunch</span>
+                  <span class="product-price">$3.49</span>
+                </div>
+                <button class="product-add-btn" data-id="p2" data-name="Crisp Organic Curly Kale" data-price="3.49" data-img="https://images.unsplash.com/photo-1628773822503-930a84000a82?auto=format&fit=crop&w=600&q=80" id="btn-add-p2">
+                  Add to Basket
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Product 3 -->
+          <div class="product-card" data-id="p3" data-category="fruits">
+            <span class="product-badge">Sweetest Season</span>
+            <div class="product-image-wrapper">
+              <img class="product-image" src="https://images.unsplash.com/photo-1560806887-1e4cd0b6cbd6?auto=format&fit=crop&w=600&q=80" alt="Crisp honeycrisp red apples">
+            </div>
+            <div class="product-info">
+              <span class="product-category">Fruits</span>
+              <h3 class="product-title">Honeycrisp Orchard Apples</h3>
+              <p class="product-desc">Incredibly crunchy and bursting with honeyed nectar. Plucked straight from Silas's sunny orchard slopes.</p>
+              <div class="product-meta">
+                <div class="product-price-box">
+                  <span class="product-weight">3 lb crate bag</span>
+                  <span class="product-price">$5.99</span>
+                </div>
+                <button class="product-add-btn" data-id="p3" data-name="Honeycrisp Orchard Apples" data-price="5.99" data-img="https://images.unsplash.com/photo-1560806887-1e4cd0b6cbd6?auto=format&fit=crop&w=600&q=80" id="btn-add-p3">
+                  Add to Basket
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Product 4 -->
+          <div class="product-card" data-id="p4" data-category="fruits">
+            <div class="product-image-wrapper">
+              <img class="product-image" src="https://images.unsplash.com/photo-1464965911861-746a04b4bca6?auto=format&fit=crop&w=600&q=80" alt="Ripe strawberries in a wooden crate">
+            </div>
+            <div class="product-info">
+              <span class="product-category">Fruits</span>
+              <h3 class="product-title">Sweet Wild Strawberries</h3>
+              <p class="product-desc">Delightfully small, highly intense red strawberries ripened naturally in sunshine. Incredibly fragrant.</p>
+              <div class="product-meta">
+                <div class="product-price-box">
+                  <span class="product-weight">1 pint basket</span>
+                  <span class="product-price">$4.50</span>
+                </div>
+                <button class="product-add-btn" data-id="p4" data-name="Sweet Wild Strawberries" data-price="4.50" data-img="https://images.unsplash.com/photo-1464965911861-746a04b4bca6?auto=format&fit=crop&w=600&q=80" id="btn-add-p4">
+                  Add to Basket
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Product 5 -->
+          <div class="product-card" data-id="p5" data-category="bakery">
+            <span class="product-badge">Freshly Baked</span>
+            <div class="product-image-wrapper">
+              <img class="product-image" src="https://images.unsplash.com/photo-1549931319-a545dcf3bc73?auto=format&fit=crop&w=600&q=80" alt="Crusty artisan sourdough loaf cut open">
+            </div>
+            <div class="product-info">
+              <span class="product-category">Bakery</span>
+              <h3 class="product-title">Wood-Fired Sourdough Loaf</h3>
+              <p class="product-desc">Slow-fermented for 24 hours and baked on hot stone hearths. Features a blistered dark crust and soft airy crumb.</p>
+              <div class="product-meta">
+                <div class="product-price-box">
+                  <span class="product-weight">approx. 1.2 lb loaf</span>
+                  <span class="product-price">$6.50</span>
+                </div>
+                <button class="product-add-btn" data-id="p5" data-name="Wood-Fired Sourdough Loaf" data-price="6.50" data-img="https://images.unsplash.com/photo-1549931319-a545dcf3bc73?auto=format&fit=crop&w=600&q=80" id="btn-add-p5">
+                  Add to Basket
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Product 6 -->
+          <div class="product-card" data-id="p6" data-category="bakery">
+            <div class="product-image-wrapper">
+              <img class="product-image" src="https://images.unsplash.com/photo-1587314168485-3236d6710814?auto=format&fit=crop&w=600&q=80" alt="Beautiful sweet scones with berry glaze">
+            </div>
+            <div class="product-info">
+              <span class="product-category">Bakery</span>
+              <h3 class="product-title">Glazed Farmhouse Oat Scones</h3>
+              <p class="product-desc">Baked fresh daily with wholesome organic oats, raw honey, and wild mountain blackberries. Rich and flaky.</p>
+              <div class="product-meta">
+                <div class="product-price-box">
+                  <span class="product-weight">pack of 4 scones</span>
+                  <span class="product-price">$4.80</span>
+                </div>
+                <button class="product-add-btn" data-id="p6" data-name="Glazed Farmhouse Oat Scones" data-price="4.80" data-img="https://images.unsplash.com/photo-1587314168485-3236d6710814?auto=format&fit=crop&w=600&q=80" id="btn-add-p6">
+                  Add to Basket
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Product 7 -->
+          <div class="product-card" data-id="p7" data-category="pantry">
+            <span class="product-badge">Raw Honey</span>
+            <div class="product-image-wrapper">
+              <img class="product-image" src="https://images.unsplash.com/photo-1587049352846-4a222e784d38?auto=format&fit=crop&w=600&q=80" alt="Fresh golden forest wildflower honey jar">
+            </div>
+            <div class="product-info">
+              <span class="product-category">Pantry</span>
+              <h3 class="product-title">Raw Wildflower Honey Jar</h3>
+              <p class="product-desc">Completely raw, unfiltered, cold-pressed forest blossom honey. Hand-spun on Elena's mountain hives.</p>
+              <div class="product-meta">
+                <div class="product-price-box">
+                  <span class="product-weight">16 oz jar</span>
+                  <span class="product-price">$12.00</span>
+                </div>
+                <button class="product-add-btn" data-id="p7" data-name="Raw Wildflower Honey Jar" data-price="12.00" data-img="https://images.unsplash.com/photo-1587049352846-4a222e784d38?auto=format&fit=crop&w=600&q=80" id="btn-add-p7">
+                  Add to Basket
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Product 8 -->
+          <div class="product-card" data-id="p8" data-category="pantry">
+            <div class="product-image-wrapper">
+              <img class="product-image" src="https://images.unsplash.com/photo-1516448620398-c5f44bf9f441?auto=format&fit=crop&w=600&q=80" alt="Fresh brown eggs in a carton">
+            </div>
+            <div class="product-info">
+              <span class="product-category">Pantry</span>
+              <h3 class="product-title">Pasture Golden Yolks</h3>
+              <p class="product-desc">collected fresh daily from pasture-raised, clover-fed chickens. Yields vibrant, rich orange yolks.</p>
+              <div class="product-meta">
+                <div class="product-price-box">
+                  <span class="product-weight">1 dozen box</span>
+                  <span class="product-price">$5.50</span>
+                </div>
+                <button class="product-add-btn" data-id="p8" data-name="Pasture Golden Yolks" data-price="5.50" data-img="https://images.unsplash.com/photo-1516448620398-c5f44bf9f441?auto=format&fit=crop&w=600&q=80" id="btn-add-p8">
+                  Add to Basket
+                </button>
+              </div>
+            </div>
+          </div>
+
+        </div>
+        
+      </div>
+    </section>
+
+    <!-- Farmers Stories / Testimonials -->
+    <section class="farmers" id="farmers">
+      <div class="container">
+        
+        <div class="section-header">
+          <span class="section-label">Grown With Heart</span>
+          <h2 class="section-title">Meet the Stewards of the Soil</h2>
+        </div>
+        
+        <div class="farmers-grid">
+          
+          <div class="farmer-card">
+            <div class="farmer-img-frame">
+              <img src="https://images.unsplash.com/photo-1560250097-0b93528c311a?auto=format&fit=crop&w=400&q=80" alt="Portrait of Farmer Silas smiling">
+            </div>
+            <div class="farmer-content">
+              <span class="farmer-role">Orchard Specialist</span>
+              <h3 class="farmer-name">Farmer Silas Orchard</h3>
+              <p class="farmer-quote">
+                "Our family has tended the north slope apple orchards for three generations. We prune every single twig by hand, ensuring that each apple absorbs perfect autumn sunlight."
+              </p>
+            </div>
+          </div>
+
+          <div class="farmer-card">
+            <div class="farmer-img-frame">
+              <img src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format&fit=crop&w=400&q=80" alt="Portrait of Elena smiling">
+            </div>
+            <div class="farmer-content">
+              <span class="farmer-role">Beekeeper & Agronomist</span>
+              <h3 class="farmer-name">Elena's Mountain Hives</h3>
+              <p class="farmer-quote">
+                "Bees are the true architects of this valley. By letting wildflower meadows bloom freely, we harvest rich, dark honey with notes of pine and lavender you cannot find anywhere else."
+              </p>
+            </div>
+          </div>
+          
+        </div>
+        
+      </div>
+    </section>
+
+    <!-- Newsletter Section -->
+    <section class="newsletter" id="newsletter">
+      <div class="container">
+        <div class="newsletter-box">
+          <h2 class="newsletter-title">Subscribe to the Harvest</h2>
+          <p class="newsletter-desc">Receive custom dawn-harvest alerts, exclusive recipes, and a 15% discount on your initial basket order.</p>
+          <form class="newsletter-form" id="newsletter-form">
+            <input class="newsletter-input" type="email" placeholder="Your farm-fresh email address" required aria-label="Email address input">
+            <button class="btn btn-secondary" type="submit" id="btn-subscribe">Subscribe</button>
+          </form>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        
+        <div class="footer-col footer-col-about">
+          <div class="footer-logo">Farmers Market<span>.</span></div>
+          <p>Connecting mindful local folks directly to the growers of the soil. Flat-rate fresh delivery, completely plastic-free packaging, harvested at daybreak.</p>
+          <div class="footer-socials">
+            <a href="#" class="social-icon" aria-label="Facebook Page">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"></path>
+              </svg>
+            </a>
+            <a href="#" class="social-icon" aria-label="Instagram Profile">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+                <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+                <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+              </svg>
+            </a>
+            <a href="#" class="social-icon" aria-label="Twitter Profile">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M23 3a10.9 10.9 0 0 1-3.14 1.53 4.48 4.48 0 0 0-7.86 3v1A10.66 10.66 0 0 1 3 4s-4 9 5 13a11.64 11.64 0 0 1-7 2c9 5 20 0 20-11.5a4.5 4.5 0 0 0-.08-.83A7.72 7.72 0 0 0 23 3z"></path>
+              </svg>
+            </a>
+          </div>
+        </div>
+
+        <div class="footer-col">
+          <h4>Farm Grocer</h4>
+          <ul class="footer-links">
+            <li><a href="#shop">Fresh Vegetables</a></li>
+            <li><a href="#shop">Sweet Orchard Fruits</a></li>
+            <li><a href="#shop">Fresh Sourdough & Crust</a></li>
+            <li><a href="#shop">Dairy Cottage & Golden Eggs</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Our Community</h4>
+          <ul class="footer-links">
+            <li><a href="#farmers">Family Farmers</a></li>
+            <li><a href="#">Eco-Conscious Transport</a></li>
+            <li><a href="#">Plastic-Free Promise</a></li>
+            <li><a href="#">Returnable Farm Crates</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>General Office</h4>
+          <ul class="footer-links">
+            <li><span style="opacity: 0.8;">Stand #14, Green Valley Road</span></li>
+            <li><span style="opacity: 0.8;">support@farmersmarket.co</span></li>
+            <li><span style="opacity: 0.8;">+1 (555) 746-3729</span></li>
+            <li><a href="#">Frequently Asked Questions</a></li>
+          </ul>
+        </div>
+        
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; 2026 Farmers Market Delivery System. All rights reserved to family growers.</p>
+        <p>Designed with Chalk, Wood &amp; Heart.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Shopping Cart Slide-out Drawer Overlay Container -->
+  <div class="cart-overlay" id="cart-overlay">
+    <div class="cart-drawer" id="cart-drawer" role="dialog" aria-modal="true" aria-labelledby="cart-title-lbl">
+      
+      <div class="cart-header">
+        <h2 class="cart-title" id="cart-title-lbl">Your Farm Basket</h2>
+        <button class="cart-close-btn" id="cart-close-btn" aria-label="Close Basket Drawer">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <line x1="18" y1="6" x2="6" y2="18"></line>
+            <line x1="6" y1="6" x2="18" y2="18"></line>
+          </svg>
+        </button>
+      </div>
+      
+      <!-- Cart Items List Container -->
+      <div class="cart-items-container" id="cart-items-container">
+        <!-- Javascript renders items here -->
+      </div>
+      
+      <!-- Cart Footer / Summary -->
+      <div class="cart-footer" id="cart-footer">
+        <div class="cart-summary-row">
+          <span>Fresh Produce Subtotal:</span>
+          <span id="cart-subtotal">$0.00</span>
+        </div>
+        <div class="cart-summary-row">
+          <span>Flat Farm Delivery Fee:</span>
+          <span id="cart-delivery">$3.99</span>
+        </div>
+        <div class="cart-summary-row total">
+          <span>Total Payable:</span>
+          <span id="cart-total">$3.99</span>
+        </div>
+        
+        <!-- Interactive Primary Accent CTA: Reserved strictly for Checkout -->
+        <button class="btn btn-primary btn-checkout" id="btn-checkout">
+          Place Your Order ($3.99)
+        </button>
+      </div>
+      
+    </div>
+  </div>
+
+  <!-- Success Confirmation Modal -->
+  <div class="order-success-overlay" id="order-success-overlay"></div>
+  <div class="order-success-modal" id="order-success-modal" role="dialog" aria-modal="true" aria-labelledby="success-title-lbl">
+    <div class="success-icon">🍎</div>
+    <h2 class="success-title" id="success-title-lbl">Harvest Scheduled!</h2>
+    <p class="success-desc">
+      Thank you for supporting local family farmers. Our harvest hands are preparing your basket right now. We will deliver it fresh to your doorstep before sunset today.
+    </p>
+    <!-- Sole interaction driver on the popup view: Tertiary color -->
+    <button class="btn btn-primary" id="btn-success-close">Continue Shopping</button>
+  </div>
+
+  <!-- Core Javascript Implementation -->
+  <script>
+    // Shopping Cart State
+    let cart = [];
+    const flatDeliveryFee = 3.99;
+
+    // DOM Selectors
+    const cartTrigger = document.getElementById('cart-trigger');
+    const cartCloseBtn = document.getElementById('cart-close-btn');
+    const cartOverlay = document.getElementById('cart-overlay');
+    const cartCountElement = document.getElementById('cart-count');
+    const cartItemsContainer = document.getElementById('cart-items-container');
+    const cartSubtotalElement = document.getElementById('cart-subtotal');
+    const cartTotalElement = document.getElementById('cart-total');
+    const checkoutBtn = document.getElementById('btn-checkout');
+    
+    const successOverlay = document.getElementById('order-success-overlay');
+    const successModal = document.getElementById('order-success-modal');
+    const successCloseBtn = document.getElementById('btn-success-close');
+    
+    const tabBtns = document.querySelectorAll('.tab-btn');
+    const productCards = document.querySelectorAll('.product-card');
+    const newsletterForm = document.getElementById('newsletter-form');
+    const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+    const navMenu = document.getElementById('nav-menu');
+
+    // 1. Drawer Event Listeners
+    cartTrigger.addEventListener('click', () => {
+      cartOverlay.classList.add('active');
+      document.body.style.overflow = 'hidden'; // Lock main scrolling
+    });
+
+    cartCloseBtn.addEventListener('click', () => {
+      cartOverlay.classList.remove('active');
+      document.body.style.overflow = ''; // Unlock main scrolling
+    });
+
+    cartOverlay.addEventListener('click', (e) => {
+      if (e.target === cartOverlay) {
+        cartOverlay.classList.remove('active');
+        document.body.style.overflow = '';
+      }
+    });
+
+    // 2. Add To Basket Mechanic
+    const addBtns = document.querySelectorAll('.product-add-btn');
+    addBtns.forEach(btn => {
+      btn.addEventListener('click', (e) => {
+        const id = btn.getAttribute('data-id');
+        const name = btn.getAttribute('data-name');
+        const price = parseFloat(btn.getAttribute('data-price'));
+        const img = btn.getAttribute('data-img');
+
+        // Check if item exists in cart
+        const existingItem = cart.find(item => item.id === id);
+
+        if (existingItem) {
+          existingItem.qty += 1;
+        } else {
+          cart.push({ id, name, price, img, qty: 1 });
+        }
+
+        // Trigger micro-animation on button and count badge
+        btn.innerHTML = 'Added ✓';
+        btn.style.backgroundColor = 'var(--color-surface)';
+        btn.style.borderColor = 'var(--color-primary)';
+        setTimeout(() => {
+          btn.innerHTML = 'Add to Basket';
+          btn.style.backgroundColor = '';
+          btn.style.borderColor = '';
+        }, 1500);
+
+        cartCountElement.style.transform = 'scale(1.3)';
+        setTimeout(() => {
+          cartCountElement.style.transform = 'scale(1)';
+        }, 300);
+
+        updateCartUI();
+      });
+    });
+
+    // 3. Update Cart Content and Summary Calculations
+    function updateCartUI() {
+      // Clear current listing
+      cartItemsContainer.innerHTML = '';
+
+      let itemsCount = 0;
+      let subtotal = 0;
+
+      if (cart.length === 0) {
+        // Display Beautiful Empty Cart State
+        cartItemsContainer.innerHTML = `
+          <div class="cart-empty">
+            <div class="cart-empty-icon">🥬</div>
+            <h3 class="cart-empty-title">Your basket is looking empty...</h3>
+            <p>Fill it up with fresh, crisp organic vegetables, fruits, and stone-baked bakery items from our market stand!</p>
+          </div>
+        `;
+        document.getElementById('cart-footer').style.display = 'none';
+      } else {
+        document.getElementById('cart-footer').style.display = 'block';
+
+        cart.forEach(item => {
+          itemsCount += item.qty;
+          subtotal += item.price * item.qty;
+
+          const itemElement = document.createElement('div');
+          itemElement.className = 'cart-item';
+          itemElement.innerHTML = `
+            <img class="cart-item-img" src="${item.img}" alt="${item.name}">
+            <div class="cart-item-details">
+              <h4 class="cart-item-title">${item.name}</h4>
+              <span class="cart-item-price">$${(item.price * item.qty).toFixed(2)}</span>
+              <div class="cart-item-controls">
+                <button class="quantity-btn" onclick="adjustQty('${item.id}', -1)" aria-label="Decrease quantity">-</button>
+                <span class="cart-item-qty">${item.qty}</span>
+                <button class="quantity-btn" onclick="adjustQty('${item.id}', 1)" aria-label="Increase quantity">+</button>
+              </div>
+            </div>
+            <button class="cart-item-remove" onclick="removeCartItem('${item.id}')" aria-label="Delete item">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <polyline points="3 6 5 6 21 6"></polyline>
+                <path d="M19 6v14a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V6m3 0V4a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2"></path>
+              </svg>
+            </button>
+          `;
+          cartItemsContainer.appendChild(itemElement);
+        });
+      }
+
+      // Update counters
+      cartCountElement.textContent = itemsCount;
+      
+      // Update dollar summaries
+      cartSubtotalElement.textContent = `$${subtotal.toFixed(2)}`;
+      const totalAmount = subtotal + flatDeliveryFee;
+      
+      if (cart.length > 0) {
+        cartTotalElement.textContent = `$${totalAmount.toFixed(2)}`;
+        checkoutBtn.textContent = `Place Your Order ($${totalAmount.toFixed(2)})`;
+      }
+    }
+
+    // Helper: Adjust Item Qty in Cart
+    window.adjustQty = function(id, direction) {
+      const item = cart.find(item => item.id === id);
+      if (item) {
+        item.qty += direction;
+        if (item.qty <= 0) {
+          removeCartItem(id);
+        } else {
+          updateCartUI();
+        }
+      }
+    };
+
+    // Helper: Remove Item Entirely from Cart
+    window.removeCartItem = function(id) {
+      cart = cart.filter(item => item.id !== id);
+      updateCartUI();
+    };
+
+    // Initialize UI
+    updateCartUI();
+
+    // 4. Shop Category Filtering Tabs
+    tabBtns.forEach(btn => {
+      btn.addEventListener('click', () => {
+        // Toggle Active Tab state
+        tabBtns.forEach(b => b.classList.remove('active'));
+        btn.classList.add('active');
+
+        // Apply visual filtering
+        const selectedCategory = btn.getAttribute('data-category');
+        
+        productCards.forEach(card => {
+          const cardCategory = card.getAttribute('data-category');
+          if (selectedCategory === 'all' || cardCategory === selectedCategory) {
+            card.style.display = 'flex';
+          } else {
+            card.style.display = 'none';
+          }
+        });
+      });
+    });
+
+    // 5. Checkout / Place Order Success Trigger
+    checkoutBtn.addEventListener('click', () => {
+      // Hide basket drawer
+      cartOverlay.classList.remove('active');
+      
+      // Show checkout success feedback modal
+      successOverlay.classList.add('active');
+      successModal.classList.add('active');
+      
+      // Clear shopping state
+      cart = [];
+      updateCartUI();
+    });
+
+    // Dismiss Success modal
+    successCloseBtn.addEventListener('click', () => {
+      successOverlay.classList.remove('active');
+      successModal.classList.remove('active');
+      document.body.style.overflow = '';
+    });
+
+    successOverlay.addEventListener('click', () => {
+      successOverlay.classList.remove('active');
+      successModal.classList.remove('active');
+      document.body.style.overflow = '';
+    });
+
+    // 6. Newsletter Subscription feedback
+    newsletterForm.addEventListener('submit', (e) => {
+      e.preventDefault();
+      const emailInput = newsletterForm.querySelector('.newsletter-input');
+      const oldVal = emailInput.value;
+      emailInput.value = '';
+      
+      const submitBtn = document.getElementById('btn-subscribe');
+      submitBtn.textContent = 'Subscribed! 🥬';
+      submitBtn.style.backgroundColor = 'var(--color-surface)';
+      submitBtn.style.color = 'var(--color-primary)';
+      
+      setTimeout(() => {
+        submitBtn.textContent = 'Subscribe';
+        submitBtn.style.backgroundColor = '';
+        submitBtn.style.color = '';
+      }, 3000);
+    });
+
+    // 7. Mobile Navigation Toggle
+    mobileMenuBtn.addEventListener('click', () => {
+      if (navMenu.style.display === 'flex') {
+        navMenu.style.display = 'none';
+      } else {
+        navMenu.style.display = 'flex';
+        navMenu.style.flexDirection = 'column';
+        navMenu.style.position = 'absolute';
+        navMenu.style.top = '100%';
+        navMenu.style.left = '0';
+        navMenu.style.width = '100%';
+        navMenu.style.backgroundColor = 'rgba(31, 42, 32, 0.98)';
+        navMenu.style.padding = '20px';
+        navMenu.style.borderBottom = '1px dashed var(--color-secondary)';
+        navMenu.style.gap = '15px';
+        
+        // Add listeners to close menu upon clicking nav links
+        const navLinks = navMenu.querySelectorAll('.nav-link');
+        navLinks.forEach(link => {
+          link.addEventListener('click', () => {
+            if (window.innerWidth <= 768) {
+              navMenu.style.display = 'none';
+            }
+          });
+        });
+      }
+    });
+
+    // Restore desktop menu in case window is resized
+    window.addEventListener('resize', () => {
+      if (window.innerWidth > 768) {
+        navMenu.removeAttribute('style');
+      }
+    });
+
+    // 8. Real-time Search Logic
+    const searchInput = document.getElementById('search-input');
+    const searchBtn = document.getElementById('search-btn');
+    const productsGrid = document.getElementById('products-grid');
+
+    // Create a "No Results" message card
+    const noResultsMsg = document.createElement('div');
+    noResultsMsg.className = 'feature-card';
+    noResultsMsg.style.gridColumn = '1 / -1';
+    noResultsMsg.style.display = 'none';
+    noResultsMsg.style.padding = '40px';
+    noResultsMsg.innerHTML = `
+      <div class="feature-icon" style="font-size: 3rem; margin-bottom: var(--spacing-sm);">🍂</div>
+      <h3 class="feature-title" style="margin-bottom: var(--spacing-sm);">No harvest items found</h3>
+      <p class="feature-desc">We couldn't find any products matching your search term. Try searching for "tomatoes", "sourdough", or "honey"!</p>
+    `;
+    productsGrid.appendChild(noResultsMsg);
+
+    function performSearch() {
+      const query = searchInput.value.toLowerCase().trim();
+
+      // Reset category filter tabs to "All Goods" when a user starts searching
+      if (query.length > 0) {
+        tabBtns.forEach(b => b.classList.remove('active'));
+        document.getElementById('tab-all').classList.add('active');
+      }
+
+      let visibleCount = 0;
+
+      productCards.forEach(card => {
+        const title = card.querySelector('.product-title').textContent.toLowerCase();
+        const desc = card.querySelector('.product-desc').textContent.toLowerCase();
+        const category = card.querySelector('.product-category').textContent.toLowerCase();
+
+        if (title.includes(query) || desc.includes(query) || category.includes(query)) {
+          card.style.display = 'flex';
+          visibleCount++;
+        } else {
+          card.style.display = 'none';
+        }
+      });
+
+      if (visibleCount === 0) {
+        noResultsMsg.style.display = 'block';
+      } else {
+        noResultsMsg.style.display = 'none';
+      }
+
+      // Automatically scroll down to the shop stand if user starts typing in the search bar
+      if (query.length > 0 && window.scrollY < document.getElementById('shop').offsetTop - 150) {
+        document.getElementById('shop').scrollIntoView({ behavior: 'smooth' });
+      }
+    }
+
+    searchInput.addEventListener('input', performSearch);
+    searchBtn.addEventListener('click', (e) => {
+      e.preventDefault();
+      performSearch();
+    });
+  </script>
+</body>
+</html>

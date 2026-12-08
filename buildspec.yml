@@ -1,0 +1,19 @@
+
+version: 0.2
+
+phases:
+  install:
+    runtime-versions:
+      nodejs: 20
+    commands:
+      - echo "Installing dependencies..."
+
+  build:
+    commands:
+      - echo "Building HTML application..."
+      - ls -la
+
+artifacts:
+  files:
+    - '**/*'
+  discard-paths: no
